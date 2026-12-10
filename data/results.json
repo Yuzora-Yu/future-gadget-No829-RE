@@ -19867,5 +19867,187 @@
         }
       ]
     }
+  },
+  {
+    "date": "2026-12-11",
+    "collected_at_jst": "2026-12-11T01:44:01+09:00",
+    "protocol_version": "176248-remix-v1",
+    "target_key": "176248",
+    "quality": "OK",
+    "healthy_channels": 2,
+    "rank": "SS",
+    "signal": true,
+    "friday_lock": true,
+    "numbers": [
+      1,
+      13,
+      28,
+      29,
+      32,
+      34,
+      37
+    ],
+    "decode_evidence": [
+      {
+        "lane": 1,
+        "number": 28,
+        "matches": 6,
+        "margin": 0
+      },
+      {
+        "lane": 2,
+        "number": 34,
+        "matches": 5,
+        "margin": 2
+      },
+      {
+        "lane": 3,
+        "number": 13,
+        "matches": 5,
+        "margin": 1
+      },
+      {
+        "lane": 4,
+        "number": 37,
+        "matches": 6,
+        "margin": 1
+      },
+      {
+        "lane": 5,
+        "number": 29,
+        "matches": 6,
+        "margin": 0
+      },
+      {
+        "lane": 6,
+        "number": 1,
+        "matches": 5,
+        "margin": 0
+      },
+      {
+        "lane": 7,
+        "number": 32,
+        "matches": 6,
+        "margin": 0
+      }
+    ],
+    "detection": {
+      "target": {
+        "score_a": 2.020726,
+        "score_b": 1.587713,
+        "score_combined": 2.551552,
+        "matches_a": 78,
+        "matches_b": 75,
+        "rank_a": 3,
+        "rank_b": 7,
+        "rank_combined": 1,
+        "percentile": 100.0
+      },
+      "control_count": 127,
+      "top_controls": [
+        {
+          "key_hash": "52f4956f67",
+          "score": 2.143304,
+          "rank": 2
+        },
+        {
+          "key_hash": "1d40e6d27c",
+          "score": 2.143304,
+          "rank": 3
+        },
+        {
+          "key_hash": "e21c484285",
+          "score": 1.837118,
+          "rank": 4
+        },
+        {
+          "key_hash": "e432043a00",
+          "score": 1.632993,
+          "rank": 5
+        },
+        {
+          "key_hash": "5c3310abcc",
+          "score": 1.632993,
+          "rank": 6
+        }
+      ]
+    },
+    "packets": {
+      "a_sha256": "681f134150854da30398befd9dca57b7d79a0018927ce0d914aaca46ef24ab39",
+      "b_sha256": "bf84932e106bb9baa799a35e4aa56e332c20ca5b475e79bbf99b6b562825d61f",
+      "a_bytes": 541,
+      "b_bytes": 94910
+    },
+    "sources": {
+      "channel_a": [
+        {
+          "name": "random.org",
+          "ok": true,
+          "bytes": 384,
+          "detail": {
+            "samples": 384
+          },
+          "error": ""
+        },
+        {
+          "name": "ANU QRNG",
+          "ok": false,
+          "bytes": 0,
+          "detail": {},
+          "error": "fetch failed: https://qrng.anu.edu.au/API/jsonI.php?length=384&type=uint8: <urlopen error timed out>"
+        },
+        {
+          "name": "drand",
+          "ok": true,
+          "bytes": 32,
+          "detail": {
+            "round": 6716334,
+            "randomness": "876dbccf46e78acc1671bb2833e064666368dcd5a5dad13ceecf6a00dbb95141",
+            "relay": "api.drand.sh"
+          },
+          "error": ""
+        },
+        {
+          "name": "Bitcoin latest block",
+          "ok": true,
+          "bytes": 32,
+          "detail": {
+            "height": 979576,
+            "hash": "0000000000000000000005b551b560f92247df695d7350001df7e4a59689d3ba",
+            "provider": "blockchain.info"
+          },
+          "error": ""
+        }
+      ],
+      "channel_b": [
+        {
+          "name": "NOAA RTSW magnetic field",
+          "ok": true,
+          "bytes": 33742,
+          "detail": {
+            "rows": 90,
+            "bz_mean": 1.4674,
+            "last_time": "2026-12-10T16:40:00",
+            "source": "SOLAR1",
+            "endpoint": "services.swpc.noaa.gov"
+          },
+          "error": ""
+        },
+        {
+          "name": "NOAA RTSW solar wind",
+          "ok": true,
+          "bytes": 61076,
+          "detail": {
+            "rows": 90,
+            "density_mean": 1.5674,
+            "speed_mean": 358.77,
+            "last_time": "2026-12-10T16:39:00",
+            "source": "SOLAR1",
+            "endpoint": "services.swpc.noaa.gov"
+          },
+          "error": ""
+        }
+      ]
+    }
   }
 ]
