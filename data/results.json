@@ -20442,5 +20442,136 @@
         }
       ]
     }
+  },
+  {
+    "date": "2026-12-15",
+    "collected_at_jst": "2026-12-15T02:12:15+09:00",
+    "protocol_version": "176248-remix-v1",
+    "target_key": "176248",
+    "quality": "OK",
+    "healthy_channels": 2,
+    "rank": "-",
+    "signal": false,
+    "friday_lock": false,
+    "numbers": [],
+    "decode_evidence": [],
+    "detection": {
+      "target": {
+        "score_a": -2.020726,
+        "score_b": 0.57735,
+        "score_combined": -1.020621,
+        "matches_a": 50,
+        "matches_b": 68,
+        "rank_a": 128,
+        "rank_b": 33,
+        "rank_combined": 108,
+        "percentile": 15.748
+      },
+      "control_count": 127,
+      "top_controls": [
+        {
+          "key_hash": "ca0d67fb7d",
+          "score": 2.9598,
+          "rank": 1
+        },
+        {
+          "key_hash": "22f1feef7a",
+          "score": 2.857738,
+          "rank": 2
+        },
+        {
+          "key_hash": "33ef325951",
+          "score": 2.449489,
+          "rank": 3
+        },
+        {
+          "key_hash": "1a8665f59f",
+          "score": 2.245365,
+          "rank": 4
+        },
+        {
+          "key_hash": "dc456516df",
+          "score": 1.735055,
+          "rank": 5
+        }
+      ]
+    },
+    "packets": {
+      "a_sha256": "2c03a17f3c9167af6141dfdced40df549e06f41f9d5486e35cbc876c1b95a743",
+      "b_sha256": "9b5716b81689055a6ffc44c402d2a1dab4141ffa8607b64e6fa8a224eee2c8e3",
+      "a_bytes": 541,
+      "b_bytes": 95280
+    },
+    "sources": {
+      "channel_a": [
+        {
+          "name": "random.org",
+          "ok": true,
+          "bytes": 384,
+          "detail": {
+            "samples": 384
+          },
+          "error": ""
+        },
+        {
+          "name": "ANU QRNG",
+          "ok": false,
+          "bytes": 0,
+          "detail": {},
+          "error": "fetch failed: https://qrng.anu.edu.au/API/jsonI.php?length=384&type=uint8: <urlopen error timed out>"
+        },
+        {
+          "name": "drand",
+          "ok": true,
+          "bytes": 32,
+          "detail": {
+            "round": 6727910,
+            "randomness": "94332b3a4e2971d445114524889efe3e524e67bb64efccd081d40287727d4463",
+            "relay": "api.drand.sh"
+          },
+          "error": ""
+        },
+        {
+          "name": "Bitcoin latest block",
+          "ok": true,
+          "bytes": 32,
+          "detail": {
+            "height": 980163,
+            "hash": "000000000000000000012d6364533f7d05aaf174ab34ccd70f5a57b4edefb892",
+            "provider": "blockchain.info"
+          },
+          "error": ""
+        }
+      ],
+      "channel_b": [
+        {
+          "name": "NOAA RTSW magnetic field",
+          "ok": true,
+          "bytes": 33940,
+          "detail": {
+            "rows": 90,
+            "bz_mean": -2.6127,
+            "last_time": "2026-12-14T17:08:00",
+            "source": "SOLAR1",
+            "endpoint": "services.swpc.noaa.gov"
+          },
+          "error": ""
+        },
+        {
+          "name": "NOAA RTSW solar wind",
+          "ok": true,
+          "bytes": 61248,
+          "detail": {
+            "rows": 90,
+            "density_mean": 2.7846,
+            "speed_mean": 398.71,
+            "last_time": "2026-12-14T17:07:00",
+            "source": "SOLAR1",
+            "endpoint": "services.swpc.noaa.gov"
+          },
+          "error": ""
+        }
+      ]
+    }
   }
 ]
